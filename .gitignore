@@ -30,3 +30,4 @@ frontend/build/
 
 # --- Docker ---
 *.pid
+frontend/tsconfig.tsbuildinfo
